@@ -1,0 +1,16 @@
+# some addresses to connect via ssh
+
+# Barnard - CPU cluster - for development
+Host barnard
+    HostName login1.barnard.hpc.tu-dresden.de
+    User YOUR_ZIH_LOGIN
+
+# Capella - GPU cluster - for intensiv GPU training 
+Host capella
+    HostName login1.capella.hpc.tu-dresden.de
+    User YOUR_ZIH_LOGIN
+
+# Dataport - Data transfer
+Host dataport
+    HostName dataport1.hpc.tu-dresden.de
+    User YOUR_ZIH_LOGIN

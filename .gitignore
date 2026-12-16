@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+
+# Python bytecode
+__pycache__/
+
+# Local datasets
+data/
+
+# Generated data transfer archive
+data_upload.zip
+
+# Experiment results
+results/

@@ -56,7 +56,7 @@ echo "Compute node: $(hostname)"
 
 # Execute the training script using the previously installed
 # Python environment, without downloading dependencies.
-srun uv run --no-sync --offline python -u -m hpc_ml_tutorial.train
+srun uv run --no-sync --offline python -u -m hpc_example.train_simple_CNN
 
 # Print a message after successful completion.
 echo "Training completed successfully."

@@ -78,7 +78,7 @@ nvidia-smi
 # -u: Print Python output immediately, without buffering.
 # -m: Execute the specified Python module.
 
-srun uv run --no-sync --offline python -u -m hpc_ml_tutorial.train
+srun uv run --no-sync --offline python -u -m hpc_example.train_simple_CNN
 
 # Print a message after successful completion.
 echo "Training completed successfully."

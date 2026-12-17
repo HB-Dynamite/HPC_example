@@ -5,10 +5,10 @@
 __pycache__/
 
 # Local datasets
-data/
+/data
 
 # Generated data transfer archive
 data_upload.zip
 
 # Experiment results
-results/
+/results
